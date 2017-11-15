@@ -10,7 +10,7 @@ The GUI wallet that OV recommended.
 
 IOTA value calculator https://iota.tools
 
-I created a tutorial on how to create a XSC capable wallet in myetherwallet.com for the participants.
+A my myetherwallet.com instruction guide for the participants.
 
 https://docs.google.com/document/d/1csBowRjtgnOM2_gGVMBbBVwftNF1Efg_kP0f9l4d7N4/edit?usp=sharing
 
