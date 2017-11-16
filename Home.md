@@ -1,18 +1,16 @@
-Welcome to the main wiki!
+Welcome to the IOTA Hackathon! Included in this wiki you'll find information to kick-start your hackathon weekend.
+
+We will be updating this Wiki continually so check back frequently.
+
 
 
 https://iotasear.ch Tangle explorer (Similar to http://etherscan.io/ in the Ethereum world)
 
 https://domschiener.gitbooks.io/iota-guide/content/ This is a good on how transactions and wallets work in IOTA
 
-https://github.com/iotaledger/wallet/releases
-The GUI wallet that OV recommended.
 
 IOTA value calculator https://iota.tools
 
-A my myetherwallet.com instruction guide for the participants.
-
-https://docs.google.com/document/d/1csBowRjtgnOM2_gGVMBbBVwftNF1Efg_kP0f9l4d7N4/edit?usp=sharing
 
 Node.js boilerplate
 https://github.com/sahat/hackathon-starter
